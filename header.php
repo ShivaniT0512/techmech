@@ -6,7 +6,7 @@ if (empty($_SESSION['csrf_token'])) {
     $_SESSION['csrf_token'] = bin2hex(random_bytes(32));
 }
 if (!isset($pageTitle)) $pageTitle = 'Efficiency In Every Move | Material Handling Solutions';
-if (!isset($pageDesc)) $pageDesc = 'Mechsow - Leading manufacturer of belt, roller, screw & slat conveyor systems. 10+ years experience in material handling solutions. Based in Vapi, Gujarat.';
+if (!isset($pageDesc)) $pageDesc = 'Mechsow - Leading manufacturer of belt, roller, screw & slat conveyor systems. 12+ years experience in material handling solutions. Based in Vapi, Gujarat.';
 if (!isset($pageKeywords)) $pageKeywords = 'conveyor systems, belt conveyor, roller conveyor, screw conveyor, material handling, industrial automation, Vapi Gujarat';
 if (!isset($currentPage)) $currentPage = 'home';
 ?>

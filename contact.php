@@ -26,7 +26,7 @@ include 'header.php';
           <div class="contact-card">
             <i class="fas fa-phone-alt"></i>
             <h4>Call Us</h4>
-            <p><a href="tel:+919512696191">+91 95126 96191</a><br><a href="tel:+918460640743">+91 84606 40743</a></p>
+            <p><a href="tel:+919512696191">+91 95126 96191</a></p>
           </div>
           <div class="contact-card">
             <i class="fas fa-envelope"></i>

@@ -6,7 +6,7 @@
         <a href="index.php" class="logo">
           <img src="images/logo.png" alt="Mechsow" style="height: 60px; width: auto;">
         </a>
-        <p>Engineering efficient material handling solutions for industries across India. 10+ years of experience in designing and manufacturing conveyor systems.</p>
+        <p>Engineering efficient material handling solutions for industries across India. 12+ years of experience in designing and manufacturing conveyor systems.</p>
         <div class="footer-social">
           <a href="https://youtube.com/@techmechengineering-1" target="_blank" rel="noopener noreferrer"><i class="fab fa-youtube"></i></a>
         </div>

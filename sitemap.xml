@@ -1,13 +1,25 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://mechsow.com/</loc>
-    <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
-  </url>
-  <url>
-    <loc>https://mechsow.com/blog.html</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
+  <url><loc>https://mechsow.com/</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://mechsow.com/blog</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://mechsow.com/products/screw-conveyor</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://mechsow.com/products/flat-belt-conveyor</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://mechsow.com/products/inclined-belt-conveyor</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://mechsow.com/products/truck-loading-conveyor</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://mechsow.com/products/bucket-elevator</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://mechsow.com/products/gravity-roller-conveyor</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://mechsow.com/products/powered-roller-conveyor</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://mechsow.com/products/slat-chain-conveyor</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://mechsow.com/products/wire-mesh-conveyor</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://mechsow.com/products/vibro-sieve</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://mechsow.com/products/linear-vibro-feeder</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://mechsow.com/products/linear-vibrating-screen</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://mechsow.com/products/pneumatic-conveying-system</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://mechsow.com/products/drum-filling-machine</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://mechsow.com/products/tank-fabrication</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://mechsow.com/products/ms-trolley-pallet-grating</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://mechsow.com/blog/screw-conveyor-quote-checklist</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://mechsow.com/blog/screw-vs-belt-conveyor</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://mechsow.com/blog/ms-ss304-ss316-conveyor-material</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://mechsow.com/blog/roller-conveyor-maintenance-checklist</loc><lastmod>2026-12-15</lastmod></url>
 </urlset>
