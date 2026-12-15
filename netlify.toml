@@ -13,6 +13,11 @@
 
 # Cache images aggressively since filenames don't change on edit
 [[headers]]
+  for = "/assets/fonts/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+
+[[headers]]
   for = "/images/*"
   [headers.values]
     Cache-Control = "public, max-age=31536000, immutable"
@@ -42,3 +47,19 @@
   from = "/contact.php"
   to = "/#contact"
   status = 301
+
+# Clean URLs for the product and blog pages
+[[redirects]]
+  from = "/blog"
+  to = "/blog.html"
+  status = 200
+
+[[redirects]]
+  from = "/products/:slug"
+  to = "/products/:slug.html"
+  status = 200
+
+[[redirects]]
+  from = "/blog/:slug"
+  to = "/blog/:slug.html"
+  status = 200

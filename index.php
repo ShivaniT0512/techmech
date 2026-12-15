@@ -1,6 +1,6 @@
 <?php
 $pageTitle = 'Efficiency In Every Move | Material Handling Solutions';
-$pageDesc = 'Mechsow - Leading manufacturer of belt, roller, screw & slat conveyor systems. 10+ years experience in material handling solutions. Based in Vapi, Gujarat.';
+$pageDesc = 'Mechsow - Leading manufacturer of belt, roller, screw & slat conveyor systems. 12+ years experience in material handling solutions. Based in Vapi, Gujarat.';
 $pageKeywords = 'conveyor systems, belt conveyor, roller conveyor, screw conveyor, material handling, industrial automation, Vapi Gujarat';
 $currentPage = 'home';
 include 'header.php';
@@ -14,7 +14,7 @@ include 'header.php';
   <div class="hero-conveyor-line"></div>
   <div class="hero-content">
     <div class="hero-text">
-      <div class="hero-badge"><i class="fas fa-circle"></i> 10+ Years of Engineering Excellence</div>
+      <div class="hero-badge"><i class="fas fa-circle"></i> 12+ Years of Engineering Excellence</div>
       <h1>Engineering Efficient <span>Material Handling</span> Solutions</h1>
       <p class="hero-sub">Custom Designed Belt, Roller, Screw &amp; Slat Conveyor Systems Built For Industrial Performance. Trusted by leading manufacturers across India.</p>
       <div class="hero-btns">
@@ -22,7 +22,7 @@ include 'header.php';
         <a href="#contact" class="btn btn-outline"><i class="fas fa-calendar-alt"></i> Schedule Consultation</a>
       </div>
       <div class="hero-trust">
-        <div class="trust-item"><i class="fas fa-award"></i><span>10+ Years Industry Experience</span></div>
+        <div class="trust-item"><i class="fas fa-award"></i><span>12+ Years Industry Experience</span></div>
         <div class="trust-item"><i class="fas fa-tools"></i><span>Installation &amp; Commissioning Support</span></div>
         <div class="trust-item"><i class="fas fa-drafting-compass"></i><span>Custom Engineering Solutions</span></div>
         <div class="trust-item"><i class="fas fa-map-marked-alt"></i><span>Pan India Service Network</span></div>
@@ -60,7 +60,7 @@ include 'header.php';
     <div class="about-grid">
       <div class="about-image reveal">
         <img src="images/about.jpg" alt="Mechsow Facility" style="width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:var(--radius-lg);">
-        <div class="about-experience"><div class="number">10+</div><div class="label">Years Experience</div></div>
+        <div class="about-experience"><div class="number">12+</div><div class="label">Years Experience</div></div>
       </div>
       <div class="about-content reveal">
         <div class="section-label">About Mechsow</div>
@@ -140,7 +140,7 @@ include 'header.php';
       <p class="section-desc">What sets us apart in the material handling industry — a combination of experience, engineering excellence and customer commitment.</p>
     </div>
     <div class="why-grid">
-      <div class="why-card reveal"><div class="why-icon"><i class="fas fa-award"></i></div><h3>10+ Years Experience</h3><p>Deep industry knowledge gained through a decade of solving complex material handling challenges.</p></div>
+      <div class="why-card reveal"><div class="why-icon"><i class="fas fa-award"></i></div><h3>12+ Years Experience</h3><p>Deep industry knowledge gained through a decade of solving complex material handling challenges.</p></div>
       <div class="why-card reveal"><div class="why-icon"><i class="fas fa-drafting-compass"></i></div><h3>Customized Engineering</h3><p>Every solution is tailored to your specific application, facility layout and production goals.</p></div>
       <div class="why-card reveal"><div class="why-icon"><i class="fas fa-industry"></i></div><h3>In-house Manufacturing</h3><p>Complete control over quality with our own manufacturing facility and skilled workforce.</p></div>
       <div class="why-card reveal"><div class="why-icon"><i class="fas fa-shield-alt"></i></div><h3>Quality Assurance</h3><p>Rigorous testing and quality checks at every stage from design to final commissioning.</p></div>
@@ -330,7 +330,7 @@ include 'header.php';
     <div class="contact-grid">
       <div class="reveal">
         <div class="contact-cards">
-          <div class="contact-card"><i class="fas fa-phone-alt"></i><h4>Call Us</h4><p><a href="tel:+919512696191">+91 95126 96191</a><br><a href="tel:+918460640743">+91 84606 40743</a></p></div>
+          <div class="contact-card"><i class="fas fa-phone-alt"></i><h4>Call Us</h4><p><a href="tel:+919512696191">+91 95126 96191</a></p></div>
           <div class="contact-card"><i class="fas fa-envelope"></i><h4>Email Us</h4><p><a href="mailto:techmechengineering1@gmail.com">techmechengineering1<br>@gmail.com</a></p></div>
           <div class="contact-card"><i class="fas fa-map-marker-alt"></i><h4>Office Address</h4><p>Plot No. 584/Pakki 1, Gala No. 3, Near Canal, 4th Phase GIDC, Vapi, Gujarat</p></div>
           <div class="contact-card"><i class="fas fa-building"></i><h4>Registered Address</h4><p>A-201 Mangalam Heights, Near Lakeview Residency, Dungra, Vapi, Gujarat</p></div>
