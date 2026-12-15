@@ -66,7 +66,7 @@ button,input,select,textarea{font:inherit;color:inherit}
 .hero .lead{margin-bottom:34px}
 .hero-ctas{display:flex;flex-wrap:wrap;gap:14px}
 .hero-art{position:relative;aspect-ratio:1.5/1}
-.hero-art img{position:absolute;inset:0;width:118%;max-width:none;height:auto;margin:auto;left:-6%;top:50%;transform:translateY(-50%);filter:drop-shadow(0 40px 40px rgba(0,0,0,.55));animation:float 7s ease-in-out infinite}
+.hero-art img{position:absolute;inset:0;width:100%;max-width:100%;height:auto;margin:auto;left:0;top:50%;transform:translateY(-50%);filter:drop-shadow(0 40px 40px rgba(0,0,0,.55));animation:float 7s ease-in-out infinite}
 @keyframes float{50%{transform:translateY(calc(-50% - 12px))}}
 .hero-art .spec{display:none;position:absolute;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--blue2);display:flex;align-items:center;gap:8px}
 .hero-art .spec::before{content:"";width:28px;height:1px;background:var(--blue2)}
